@@ -1,20 +1,43 @@
-# JavaScript Practice
+# 🚀 JavaScript Learning Journey
 
-Day 69/100 – 100 Days of Code 🚀
+Welcome to my JavaScript learning repository!
 
-Learning JavaScript fundamentals with Apna College by Shradha Khapra.
+I'm documenting my JavaScript learning journey as part of my **#100DaysOfCode challenge**. This repository contains the concepts I learn, code examples, and hands-on practice programs as I strengthen my JavaScript fundamentals.
 
-## Topics Covered
+## 🎯 Goal
+- Build strong JavaScript fundamentals.
+- Improve logical thinking and problem-solving.
+- Practise coding consistently.
+- Build a strong foundation for web development.
 
+## 📚 Topics Covered
+- JavaScript Basics
+- Variables and Data Types
 - Strings
-- String Indices
-- null and undefined
-- JavaScript Console
-- Linking JavaScript Files
-- Template Literals
 - Operators
+- Comparison Operators
+- Conditional Statements (`if`, `else if`, `else`)
 
-## Goal
+*More topics will be added as I continue learning.*
 
-Building strong JavaScript fundamentals through daily
-coding practice and hands-on learning.
+## 💻 Tech Stack
+- JavaScript
+- HTML
+- Visual Studio Code
+- Git & GitHub
+
+## 📅 My Progress
+
+**100 Days of Code Challenge**
+
+- Day 70/100 – Learning and practising JavaScript.
+- Regular coding practice and GitHub updates.
+
+## 🌱 Learning Philosophy
+
+Learning by doing, making mistakes, debugging, and improving every day.
+
+This repository represents my consistency, progress, and commitment to becoming a better developer.
+
+**One day at a time. One concept at a time. 🚀**
+
