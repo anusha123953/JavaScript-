@@ -1,14 +1,131 @@
-
 <!DOCTYPE html>
 <html>
 <head>
-    <title>JavaScript Practice</title>
+    <title>JavaScript DOM Manipulation</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        .text {
+            color: green;
+        }
+
+        .active {
+            background-color: yellow;
+            color: red;
+        }
+
+        #parent {
+            padding: 15px;
+            background-color: lightblue;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Hello JavaScript!</h1>
+    <h1 id="heading">JavaScript DOM Manipulation</h1>
 
-    <script src="./app.js"></script>
+    <h2>1. Selecting Element by ID</h2>
+    <p id="demo">Hello World</p>
+
+    <h2>2. Selecting Elements by Class Name</h2>
+    <p class="text">First Paragraph</p>
+    <p class="text">Second Paragraph</p>
+
+    <h2>3. Selecting Elements by Tag Name</h2>
+    <p>Paragraph One</p>
+    <p>Paragraph Two</p>
+
+    <h2>4. Query Selectors</h2>
+    <p id="query">Query Selector Example</p>
+
+    <h2>5. Setting Content in Objects</h2>
+    <p id="content">Old Content</p>
+
+    <h2>6. Manipulating Attributes</h2>
+    <img id="myImage"
+         src="https://placehold.co/150x100"
+         alt="Sample Image">
+
+    <h2>7. Manipulating Style</h2>
+    <p id="style">Change My Style</p>
+
+    <h2>8. classList Property</h2>
+    <p id="classDemo">Class List Example</p>
+
+    <h2>9. Navigation on Page</h2>
+    <div id="parent">
+        Parent Element
+        <p id="first">First Child</p>
+        <p id="second">Second Child</p>
+    </div>
+
+    <button onclick="runExamples()">Run JavaScript</button>
+
+    <script>
+
+        function runExamples() {
+
+            // 1. Selecting Element by ID
+            let element = document.getElementById("demo");
+            console.log(element);
+
+            // 2. Selecting Elements by Class Name
+            let elements = document.getElementsByClassName("text");
+            console.log(elements);
+
+            // 3. Selecting Elements by Tag Name
+            let tags = document.getElementsByTagName("p");
+            console.log(tags);
+
+            // 4. Query Selectors
+            let query = document.querySelector("#query");
+            let allQueries = document.querySelectorAll(".text");
+            console.log(query);
+            console.log(allQueries);
+
+            // 5. Setting Content in Objects
+            document.getElementById("content").innerHTML =
+                "Welcome to JavaScript";
+
+            // 6. Manipulating Attributes
+            let image = document.getElementById("myImage");
+            image.setAttribute("alt", "Updated Image");
+
+            // 7. Manipulating Style
+            let style = document.getElementById("style");
+            style.style.color = "blue";
+            style.style.fontSize = "25px";
+            style.style.backgroundColor = "lightyellow";
+
+            // 8. classList Property
+            let classDemo = document.getElementById("classDemo");
+            classDemo.classList.add("active");
+
+            // 9. Navigation on Page
+            let parent = document.getElementById("first").parentElement;
+            let children = parent.children;
+            let next = document.getElementById("first").nextElementSibling;
+            let previous = document.getElementById("second").previousElementSibling;
+
+            console.log("Parent:", parent);
+            console.log("Children:", children);
+            console.log("Next Element:", next);
+            console.log("Previous Element:", previous);
+
+            alert("All DOM examples executed successfully!");
+        }
+
+    </script>
 
 </body>
 </html>
