@@ -30,7 +30,7 @@ I'm documenting my JavaScript learning journey as part of my **#100DaysOfCode ch
 
 **100 Days of Code Challenge**
 
-- Day 70/100 – Learning and practising JavaScript.
+- Day 74/100 – Learning and practising JavaScript.
 - Regular coding practice and GitHub updates.
 
 ## 🌱 Learning Philosophy
